@@ -74,18 +74,22 @@ export default function Home() {
         </Section>
       )}
 
-      <Section title={featured.length ? "Featured projects" : "Selected projects"} eyebrow="Work" action={<Link href="/projects" className="text-sm text-accent underline underline-offset-4">All {projects.length} projects</Link>}>
-        <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-          {shown.map((p) => <li key={p.slug}><ProjectCard project={p} /></li>)}
-        </ul>
-      </Section>
-
       <Section title="Experience" eyebrow="Career" action={<Link href="/experience" className="text-sm text-accent underline underline-offset-4">Full timeline</Link>}>
         <ol className="grid gap-4 md:grid-cols-3">
           {experience.map((e) => (
             <li key={e.id}><Card className="h-full"><p className="font-medium">{e.title}</p><p className="text-sm text-muted">{e.company}</p>{e.duration && <p className="mt-1 text-sm text-muted">{e.duration}</p>}</Card></li>
           ))}
         </ol>
+      </Section>
+
+      <Section title="Education" eyebrow="Background">
+        {education.map((e) => (
+          <Card key={e.degree}>
+            <p className="font-medium">{e.degree}</p>
+            {e.specialization && <p className="text-muted">Specialization: {e.specialization}</p>}
+            {(e.university || e.graduationYear) && <p className="text-sm text-muted">{[e.university, e.graduationYear].filter(Boolean).join(" · ")}</p>}
+          </Card>
+        ))}
       </Section>
 
       {skills.length > 0 && (
@@ -101,14 +105,10 @@ export default function Home() {
         </Section>
       )}
 
-      <Section title="Education" eyebrow="Background">
-        {education.map((e) => (
-          <Card key={e.degree}>
-            <p className="font-medium">{e.degree}</p>
-            {e.specialization && <p className="text-muted">Specialization: {e.specialization}</p>}
-            {(e.university || e.graduationYear) && <p className="text-sm text-muted">{[e.university, e.graduationYear].filter(Boolean).join(" · ")}</p>}
-          </Card>
-        ))}
+      <Section title={featured.length ? "Featured projects" : "Selected projects"} eyebrow="Work" action={<Link href="/projects" className="text-sm text-accent underline underline-offset-4">All {projects.length} projects</Link>}>
+        <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          {shown.map((p) => <li key={p.slug}><ProjectCard project={p} /></li>)}
+        </ul>
       </Section>
 
       <Section title="Let's talk">
