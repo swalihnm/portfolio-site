@@ -56,7 +56,7 @@ export default function Home() {
           </Reveal>
           <div className="mx-auto md:mx-0">
             {profile.photo ? (
-              <Image src={profile.photo} alt={`Portrait of ${profile.name}`} width={288} height={288} priority className="h-56 w-56 rounded-2xl border border-line object-cover md:h-72 md:w-72" />
+              <Image src={profile.photo} alt={`Portrait of ${profile.name}`} width={288} height={288} priority className="h-56 w-56 rounded-2xl border border-line object-cover object-top md:h-72 md:w-72" />
             ) : (
               <div role="img" aria-label={`${profile.name} monogram`} className="flex h-56 w-56 items-center justify-center rounded-2xl border border-line bg-surface-2 text-6xl font-semibold text-accent md:h-72 md:w-72">{initials}</div>
             )}

@@ -13,7 +13,7 @@
   "email": "abdulla.swalihnm@gmail.com",
   "linkedin": "https://www.linkedin.com/in/abdullaswalihnm",
   "github": "https://github.com/swalihnm",
-  "photo": null,
+  "photo": "/images/profile.jpg",
   "about": [
     "I am an AI Engineer based in Dubai, completing an Integrated M.Tech in Computer Science and Engineering (Business Analytics) at VIT Chennai. I work across agentic AI, RAG, voice AI, machine learning and analytics, with a focus on evaluation, guardrails, observability and production reliability.",
     "Professionally, I have shipped a production agentic AI platform for a client's event-management product on AWS, launched a real-time voice assistant, led a four-member team as Module Lead for a notification module, and earlier benchmarked sleep apnea detection models during a data science internship at UST Global.",
