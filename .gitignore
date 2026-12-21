@@ -15,5 +15,3 @@ CLAUDE.md
 .claude
 CONTENT_CHECKLIST.md
 content/_unverified
-# Resume PDFs stay local until approved; remove this line to publish them
-public/resumes/*.pdf
