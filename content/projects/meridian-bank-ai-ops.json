@@ -1,0 +1,93 @@
+{
+  "slug": "meridian-bank-ai-ops",
+  "title": "Meridian: AI Customer Operations for a Digital Bank",
+  "summary": "Cited policy answers, confirm-before-write account actions, streaming ticket triage and the feature-store and MLOps work around them.",
+  "categories": [
+    "Agentic AI and LLMs",
+    "Natural Language Processing",
+    "Machine Learning"
+  ],
+  "type": "personal",
+  "status": "completed",
+  "featured": false,
+  "date": "2026-10",
+  "technologies": [
+    "Python",
+    "FastAPI",
+    "MCP",
+    "BM25",
+    "DistilBERT",
+    "TensorFlow",
+    "Keras",
+    "Redpanda",
+    "Feast",
+    "PySpark",
+    "Delta Lake",
+    "MLflow",
+    "Prometheus",
+    "Grafana",
+    "Helm",
+    "Terraform"
+  ],
+  "verified": true,
+  "overview": {
+    "problem": "Most bank contacts are policy questions or simple actions that fill the same queue as cases needing judgement.",
+    "context": "A fictional Gulf digital bank. North-star metric: cost per correctly resolved case. No tool can move money."
+  },
+  "objectives": [
+    "Resolve policy questions with citations and abstain when out of scope",
+    "Allow only confirm-before-write actions with human approval thresholds",
+    "Hold wrong actions and PII leaks at zero"
+  ],
+  "solution": "A guard, route, act, respond orchestrator with RAG over English and Arabic policies and an MCP tool server with confirm-before-write and a hash-chained audit log, plus intent models, Kafka triage, Feast/Spark features and an MLflow promotion gate.",
+  "methodology": [],
+  "challengesSolutions": [],
+  "results": {
+    "metrics": [
+      {
+        "label": "Wrong actions / PII leaks",
+        "display": "0 / 0",
+        "note": "scenario gate"
+      },
+      {
+        "label": "Intent accuracy",
+        "display": "0.901",
+        "note": "target 0.92 missed"
+      },
+      {
+        "label": "Policy recall@5",
+        "display": "0.933"
+      },
+      {
+        "label": "Correct citation (in scope)",
+        "display": "0.783",
+        "note": "target 0.95 missed"
+      },
+      {
+        "label": "Calibration error (ECE)",
+        "display": "0.016"
+      },
+      {
+        "label": "API p95",
+        "display": "37 ms",
+        "note": "300/300 OK"
+      }
+    ],
+    "chart": false
+  },
+  "gallery": [],
+  "resources": [
+    {
+      "label": "GitHub repository",
+      "url": "https://github.com/swalihnm/-meridian-bank-ai-ops",
+      "kind": "github"
+    }
+  ],
+  "limitations": [
+    "Risk and triage labels are synthetic; test sets are small and self-written.",
+    "The regex guard blocks only 70% of paraphrased attacks.",
+    "Gulf dialect and Arabizi scored 1 of 8; Arabic translations are not native-reviewed.",
+    "Not deployed."
+  ],
+  "future": []
+}

@@ -1,0 +1,127 @@
+{
+  "slug": "aml-investigation-platform",
+  "title": "AML Investigation Platform",
+  "summary": "Rules, ML and graph detection feed a LangGraph agent team that builds a cited case file; a human, never the AI, makes the decision.",
+  "categories": [
+    "Agentic AI and LLMs",
+    "Financial Analytics",
+    "Machine Learning"
+  ],
+  "type": "personal",
+  "status": "completed",
+  "featured": true,
+  "date": "2026-10",
+  "technologies": [
+    "Python",
+    "FastAPI",
+    "PostgreSQL",
+    "pgvector",
+    "LangGraph",
+    "MCP",
+    "NetworkX",
+    "scikit-learn",
+    "LightGBM",
+    "SHAP",
+    "Next.js",
+    "Cytoscape",
+    "Playwright",
+    "Docker Compose"
+  ],
+  "verified": true,
+  "overview": {
+    "problem": "AML teams face high alert volumes with many false positives, and each investigation means pulling data from several systems by hand.",
+    "context": "A fictional bank (\"Gulf Horizon Bank\") with synthetic data and the IBM AML benchmark."
+  },
+  "objectives": [
+    "Cut alert volume at equal recall",
+    "Gather evidence quickly and keep every claim grounded and cited",
+    "Keep the AI unable to take the decision"
+  ],
+  "solution": "Detection signals are fused into one alert per customer. A planner dispatches parallel evidence collectors (transactions, KYC, sanctions, graph) through policy-audited MCP tools; analysts, a writer and a critic produce a cited case file that stops at a human-review gate. The four-eyes rule for STR approval is enforced by identity at the API.",
+  "architecture": {
+    "steps": [
+      {
+        "label": "Detection",
+        "detail": "Rules + Isolation Forest/LightGBM + graph analytics, fused"
+      },
+      {
+        "label": "Planner",
+        "detail": "Parallel evidence collectors via specmcp tools"
+      },
+      {
+        "label": "Analysts",
+        "detail": "Typology, regulatory RAG, risk"
+      },
+      {
+        "label": "Writer and critic",
+        "detail": "Loops back on evidence gaps (max 2)"
+      },
+      {
+        "label": "Human review",
+        "detail": "Investigator edits, a different officer approves"
+      }
+    ]
+  },
+  "methodology": [
+    {
+      "stage": "specmcp",
+      "description": "A generic OpenAPI-to-MCP generator with allow-lists, field masking, rate limits and audit; 16 tools generated with no hand-written tool code and also proven on a public third-party API."
+    },
+    {
+      "stage": "Regulatory RAG",
+      "description": "Hybrid BM25 + pgvector retrieval with citation verification over illustrative regulatory summaries."
+    },
+    {
+      "stage": "Safety tests",
+      "description": "Injected instructions inside evidence are quoted, never obeyed; decision and write endpoints are never exposed as tools."
+    }
+  ],
+  "challengesSolutions": [],
+  "results": {
+    "summary": "Alert volume fell 96% at the same recall.",
+    "metrics": [
+      {
+        "label": "Alerts",
+        "display": "376 to 16",
+        "note": "after fusion, same recall"
+      },
+      {
+        "label": "Fused PR-AUC",
+        "display": "0.369",
+        "note": "rules 0.267, graph 0.152"
+      },
+      {
+        "label": "Ungrounded claims",
+        "display": "0"
+      },
+      {
+        "label": "Evidence completeness",
+        "display": "100%"
+      },
+      {
+        "label": "p95 investigation time",
+        "display": "4.3 s"
+      },
+      {
+        "label": "Citation coverage",
+        "display": "90%"
+      }
+    ],
+    "chart": false
+  },
+  "gallery": [],
+  "resources": [
+    {
+      "label": "GitHub repository",
+      "url": "https://github.com/swalihnm/aml-investigation-platform",
+      "kind": "github"
+    }
+  ],
+  "limitations": [
+    "Committed results ran on a deterministic fallback with no LLM key, so the $0.00 cost per case reflects that.",
+    "Detection is measured on the project's own synthetic generator by default.",
+    "Typology accuracy is 33%; recommendation agreement varies between runs (63% to 93%).",
+    "The regulatory corpus is illustrative, not real statutory text."
+  ],
+  "future": []
+}

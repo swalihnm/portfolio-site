@@ -1,0 +1,76 @@
+{
+  "slug": "treasury-alm-analytics",
+  "title": "Treasury ALM Analytics",
+  "summary": "Deposit betas, deposit forecasting, NII drivers, Basel IRRBB and Hull-White NII-at-Risk on real FRED and FDIC data.",
+  "categories": [
+    "Financial Analytics",
+    "Forecasting"
+  ],
+  "type": "personal",
+  "status": "completed",
+  "featured": true,
+  "date": "2026-10",
+  "technologies": [
+    "Python",
+    "Polars",
+    "pandera",
+    "statsmodels",
+    "TensorFlow",
+    "LightGBM",
+    "MLflow",
+    "FastAPI",
+    "Streamlit",
+    "Hypothesis",
+    "mypy",
+    "Docker Compose"
+  ],
+  "verified": true,
+  "overview": {
+    "problem": "A bank treasury must know how deposit costs move with rates, how many deposits it will keep, and how exposed earnings and economic value are to rate shocks."
+  },
+  "objectives": [
+    "Build a reproducible, tested pipeline instead of a spreadsheet",
+    "Apply results to an illustrative bank under Basel IRRBB"
+  ],
+  "solution": "Eight modules: data, Nelson-Siegel-Svensson curves, deposit betas, deposit forecasting, anomaly detection, NII drivers, a Basel IRRBB engine and Hull-White Monte Carlo NII-at-Risk.",
+  "methodology": [],
+  "challengesSolutions": [],
+  "results": {
+    "metrics": [
+      {
+        "label": "Ensemble forecast error vs random walk",
+        "display": "-42.8%",
+        "note": "MASE 0.593 vs 1.036"
+      },
+      {
+        "label": "Curve median fit error",
+        "display": "2.9 bp"
+      },
+      {
+        "label": "Test coverage",
+        "display": "97.1%"
+      },
+      {
+        "label": "Savings pass-through",
+        "display": "1.9% to 5.7%",
+        "note": "2015-18 vs 2022-23 hikes"
+      }
+    ],
+    "chart": false
+  },
+  "gallery": [],
+  "resources": [
+    {
+      "label": "GitHub repository",
+      "url": "https://github.com/swalihnm/treasury-alm-analytics",
+      "kind": "github"
+    }
+  ],
+  "limitations": [
+    "The bank in the IRRBB modules is illustrative.",
+    "The LSTM did not beat SARIMAX on average; in 2022-23 a random walk beat every model.",
+    "'Banks pass on cuts faster than hikes' is not supported by the data.",
+    "Self-assessment, not independent validation."
+  ],
+  "future": []
+}

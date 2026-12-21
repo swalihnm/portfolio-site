@@ -1,0 +1,76 @@
+{
+  "slug": "assetlens",
+  "title": "AssetLens: FP&A for Asset and Wealth Management",
+  "summary": "SEC-filing peer benchmarking, driver-based forecasts, cost allocation and pricing, delivered as Excel, Power BI design and a board pack.",
+  "categories": [
+    "Financial Analytics",
+    "Business Intelligence",
+    "Business Analytics"
+  ],
+  "type": "personal",
+  "status": "completed",
+  "featured": false,
+  "date": "2026-10",
+  "technologies": [
+    "Python",
+    "DuckDB",
+    "dbt",
+    "statsmodels",
+    "OR-Tools",
+    "MLflow",
+    "openpyxl",
+    "python-pptx",
+    "Power BI (DAX)",
+    "Streamlit",
+    "FastAPI",
+    "Hypothesis",
+    "GitHub Actions"
+  ],
+  "verified": true,
+  "overview": {
+    "problem": "Strategic finance needs a traceable path from raw regulatory filings to benchmarks, forecasts and decisions.",
+    "context": "Public data only; internal business-unit data is synthetic; not affiliated with Goldman Sachs."
+  },
+  "objectives": [
+    "Benchmark one asset manager against six peers from SEC filings",
+    "Forecast, allocate costs and price mandates",
+    "Keep provenance for every public figure"
+  ],
+  "solution": "EDGAR/FRED ingestion with provenance, a DuckDB/dbt warehouse, benchmarking and fee-compression regressions, driver-based scenarios and Monte Carlo, five allocation methods, a live-formula Excel model parity-tested against Python, and a board pack.",
+  "methodology": [],
+  "challengesSolutions": [],
+  "results": {
+    "metrics": [
+      {
+        "label": "Fee-yield trend",
+        "display": "Falling at all 7 peers",
+        "note": "every fitted trend significant"
+      },
+      {
+        "label": "Driver forecast MAPE",
+        "display": "2.5-3.5%",
+        "note": "vs 4.5% best naive; small sample"
+      },
+      {
+        "label": "Excel vs Python parity",
+        "display": "~1e-15",
+        "note": "max relative error"
+      }
+    ],
+    "chart": false
+  },
+  "gallery": [],
+  "resources": [
+    {
+      "label": "GitHub repository",
+      "url": "https://github.com/swalihnm/assetlens",
+      "kind": "github"
+    }
+  ],
+  "limitations": [
+    "Consistent quarterly series start only in 2022 Q1; peer metrics are not perfectly comparable.",
+    "Scenario and Gulf inputs are assumptions; tax rates need adviser confirmation.",
+    "The .pbix is not included."
+  ],
+  "future": []
+}

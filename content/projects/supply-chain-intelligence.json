@@ -1,0 +1,79 @@
+{
+  "slug": "supply-chain-intelligence",
+  "title": "Supply Chain Intelligence",
+  "summary": "Probabilistic M5 forecasting, (s,S) replenishment and per-series service levels, with a defended cost number.",
+  "categories": [
+    "Forecasting",
+    "Optimization",
+    "Data Analytics"
+  ],
+  "type": "personal",
+  "status": "completed",
+  "featured": true,
+  "date": "2026-10",
+  "technologies": [
+    "Python",
+    "Polars",
+    "DuckDB",
+    "SQL",
+    "LightGBM",
+    "statsforecast",
+    "SciPy",
+    "PuLP",
+    "FastAPI",
+    "Streamlit",
+    "Docker Compose"
+  ],
+  "verified": true,
+  "overview": {
+    "problem": "A retailer holds stock across thousands of store-SKU combinations; too much ties up capital, too little loses sales.",
+    "context": "M5 data; 30,490 series; baseline reconstructed because M5 has no inventory data."
+  },
+  "objectives": [
+    "Forecast demand as a distribution",
+    "Convert it to a replenishment policy",
+    "Quantify the value of per-series service levels"
+  ],
+  "solution": "A point-in-time feature store, a model ladder up to a global Tweedie LightGBM and quantile models, MinT reconciliation over 42,840 nodes, and an expected-cost allocation of service levels per series.",
+  "methodology": [],
+  "challengesSolutions": [],
+  "results": {
+    "metrics": [
+      {
+        "label": "Inventory cost",
+        "display": "-5.0%",
+        "note": "95% CI -8.5% to -1.9%"
+      },
+      {
+        "label": "Fill rate",
+        "display": "+1.0 pt",
+        "note": "94.05% to 95.06%"
+      },
+      {
+        "label": "Test WRMSSE",
+        "display": "0.8446",
+        "note": "seasonal naive 1.1017"
+      },
+      {
+        "label": "Quantile calibration",
+        "display": "0.90 / 0.95 / 0.99",
+        "note": "covers 0.9007 / 0.9505 / 0.9885"
+      }
+    ],
+    "chart": false
+  },
+  "gallery": [],
+  "resources": [
+    {
+      "label": "GitHub repository",
+      "url": "https://github.com/swalihnm/supply-chain-intelligence",
+      "kind": "github"
+    }
+  ],
+  "limitations": [
+    "Every cost parameter is assumed; the holding-to-stockout ratio drives the answer.",
+    "The baseline is reconstructed.",
+    "A better forecast alone gave no saving; the gain came from per-series allocation."
+  ],
+  "future": []
+}

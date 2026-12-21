@@ -1,0 +1,74 @@
+{
+  "slug": "offer-uplift-at-scale",
+  "title": "Offer Uplift at Scale",
+  "summary": "A/B analysis and uplift modelling on 14M Criteo rows with PySpark and Hive, turned into a profitable targeting rule.",
+  "categories": [
+    "Data Science",
+    "Business Analytics",
+    "Machine Learning"
+  ],
+  "type": "personal",
+  "status": "completed",
+  "featured": true,
+  "date": "2026-10",
+  "technologies": [
+    "PySpark",
+    "Hive",
+    "Parquet",
+    "LightGBM",
+    "SHAP",
+    "MLflow",
+    "BigQuery",
+    "Tableau"
+  ],
+  "verified": true,
+  "overview": {
+    "problem": "Sending an offer to everyone wastes money on customers who would convert anyway or never will."
+  },
+  "objectives": [
+    "Measure the true incremental effect of an offer",
+    "Find the persuadable customers",
+    "Choose a profitable targeting policy"
+  ],
+  "solution": "A Spark/Hive bronze-silver-gold lakehouse, experiment diagnostics (SRM, balance, CUPED, bootstrap, power), S/T/X-learner and class-transformation uplift models compared by Qini AUC, and a profit analysis with the cutoff chosen on validation and reported on test.",
+  "methodology": [],
+  "challengesSolutions": [],
+  "results": {
+    "metrics": [
+      {
+        "label": "Visit lift",
+        "display": "+1.03 pp",
+        "note": "95% CI +1.01 to +1.06"
+      },
+      {
+        "label": "Target everyone",
+        "display": "-$16.9k profit"
+      },
+      {
+        "label": "Target top 23%",
+        "display": "+$398k profit",
+        "note": "ROI 248%"
+      },
+      {
+        "label": "Top-decile lift",
+        "display": "6.2 pp",
+        "note": "6x average"
+      }
+    ],
+    "chart": false
+  },
+  "gallery": [],
+  "resources": [
+    {
+      "label": "GitHub repository",
+      "url": "https://github.com/swalihnm/offer-uplift-at-scale",
+      "kind": "github"
+    }
+  ],
+  "limitations": [
+    "Covariate imbalance beyond chance is unexplained, and CUPED moves the estimate to +0.70 pp.",
+    "1,259,545 exact duplicate rows are kept and unexplained.",
+    "The economics are assumptions; the Tableau workbook is not built."
+  ],
+  "future": []
+}

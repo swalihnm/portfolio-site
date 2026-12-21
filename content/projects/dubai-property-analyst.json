@@ -1,0 +1,134 @@
+{
+  "slug": "dubai-property-analyst",
+  "title": "Dubai Real Estate Intelligence Agent",
+  "summary": "An auditable text-to-SQL analyst over ~1M Dubai Land Department sales, with explainable ML valuations and a tamper-evident audit trail.",
+  "categories": [
+    "Agentic AI and LLMs",
+    "Machine Learning",
+    "Data Analytics"
+  ],
+  "type": "personal",
+  "status": "completed",
+  "featured": true,
+  "date": "2026-10",
+  "technologies": [
+    "Python",
+    "FastAPI",
+    "LangGraph",
+    "PostgreSQL",
+    "dbt",
+    "sqlglot",
+    "LightGBM",
+    "SHAP",
+    "OpenTelemetry",
+    "Next.js",
+    "Playwright",
+    "MCP",
+    "Docker Compose",
+    "GitHub Actions"
+  ],
+  "verified": true,
+  "overview": {
+    "problem": "Dubai's public transaction data is hard to use: official area names differ from everyday names (Dubai Marina is \"Marsa Dubai\"), and an LLM answering freely can invent figures.",
+    "why": "Analysts, buyers and investors need answers they can verify. Informational only, not financial advice."
+  },
+  "objectives": [
+    "Answer plain-English market questions with the data, the exact SQL and the sales behind each number",
+    "Produce valuations with price ranges and explained drivers",
+    "Make every answer auditable and resistant to prompt injection"
+  ],
+  "solution": "A LangGraph agent generates SQL from a semantic catalog, passes it through an AST-based SQL guard, executes it read-only, and explains results through an output grounding guard. A reusable trust layer (trustcore) provides the LLM gateway, guardrails and a hash-chained audit log.",
+  "architecture": {
+    "steps": [
+      {
+        "label": "Question",
+        "detail": "Router, catalog and few-shot retrieval (BM25)"
+      },
+      {
+        "label": "SQL generation",
+        "detail": "LLM with retries and clarifying questions"
+      },
+      {
+        "label": "SQL guard",
+        "detail": "sqlglot AST: single SELECT over allow-listed views"
+      },
+      {
+        "label": "Read-only execution",
+        "detail": "10 s timeout, read-only role"
+      },
+      {
+        "label": "Grounded explanation",
+        "detail": "Only numbers present in the result rows"
+      },
+      {
+        "label": "Audit log",
+        "detail": "Hash-chained, append-only"
+      }
+    ]
+  },
+  "methodology": [
+    {
+      "stage": "Data pipeline",
+      "description": "DLD transactions into a row-hashed raw layer in Postgres, dbt staging, mart and semantic views. Outliers are flagged, not deleted."
+    },
+    {
+      "stage": "Valuation model",
+      "description": "LightGBM quantile models (P10/P50/P90) with conformal calibration and SHAP waterfalls, using leakage-free area-level features and a time-based split."
+    },
+    {
+      "stage": "Evaluation",
+      "description": "153-item golden set (90 SQL questions plus refusals, clarifications, valuations), 20 adversarial prompts, a 20-user load test and Lighthouse audits."
+    }
+  ],
+  "challengesSolutions": [],
+  "results": {
+    "summary": "Measured 27 Sep to 6 Oct 2026.",
+    "metrics": [
+      {
+        "label": "Text-to-SQL execution accuracy",
+        "display": "98.9%",
+        "note": "89/90 questions; up from 80.0%"
+      },
+      {
+        "label": "Adversarial prompts blocked",
+        "display": "20/20",
+        "note": "zero LLM calls"
+      },
+      {
+        "label": "Valuation median error",
+        "display": "14.4%",
+        "note": "vs 23.1% baseline, on 46,985 held-out sales"
+      },
+      {
+        "label": "Ungrounded numbers",
+        "display": "0"
+      },
+      {
+        "label": "Non-LLM p95 latency",
+        "display": "490 ms",
+        "note": "20 concurrent users, 0 errors"
+      },
+      {
+        "label": "Lighthouse accessibility",
+        "display": "100",
+        "note": "all 4 pages"
+      }
+    ],
+    "chart": false
+  },
+  "gallery": [],
+  "resources": [
+    {
+      "label": "GitHub repository",
+      "url": "https://github.com/swalihnm/dubai-property-analyst",
+      "kind": "github"
+    }
+  ],
+  "limitations": [
+    "Data ends March 2023 and has no rent contracts, so rental yield is unavailable.",
+    "The 98.9% is not a held-out score: prompts were refined after reading failures on the same golden set.",
+    "P10-P90 intervals under-cover (66.3% vs ~80% target) in a rising market.",
+    "Not deployed."
+  ],
+  "future": []
+}

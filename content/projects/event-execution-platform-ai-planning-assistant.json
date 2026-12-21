@@ -1,0 +1,88 @@
+{
+  "slug": "event-execution-platform-ai-planning-assistant",
+  "title": "Event Execution Platform — AI Planning Assistant",
+  "summary": "A production agentic AI platform for a client's event-management product, built at Innovation Incubator Advisory.",
+  "categories": [
+    "Agentic AI and LLMs",
+    "Automation"
+  ],
+  "type": "professional",
+  "status": "completed",
+  "featured": false,
+  "date": "2026-02",
+  "duration": "Feb 2026 - Oct 2026",
+  "role": "Junior AI Engineer",
+  "technologies": [
+    "Python",
+    "FastAPI",
+    "Strands Agents SDK",
+    "AWS ECS Fargate",
+    "ECR",
+    "S3",
+    "Bedrock",
+    "Docker",
+    "GitHub Actions",
+    "Prometheus",
+    "OpenTelemetry",
+    "Microsoft Presidio"
+  ],
+  "verified": true,
+  "overview": {
+    "background": "Client project; client details are intentionally not disclosed."
+  },
+  "objectives": [],
+  "solution": "A FastAPI platform with 32 REST endpoints, tool calling, SSE streaming and 7 LLM providers, with a configuration-driven agent lifecycle and a multi-agent orchestrator.",
+  "methodology": [
+    {
+      "stage": "Agent lifecycle",
+      "description": "Create, publish and clone agents from PDF/DOCX prompt documents (up to 10 MB) with no code changes."
+    },
+    {
+      "stage": "Multi-agent orchestration",
+      "description": "An orchestrator coordinates specialised agents across the generation workflow."
+    },
+    {
+      "stage": "Floor-plan generator",
+      "description": "A multimodal LLM planner (1K vs 16K output-token budget) paired with a deterministic geometry engine placing zones, tables and chairs in under 100 ms."
+    },
+    {
+      "stage": "Document pipeline",
+      "description": "Map-reduce over PDF, DOCX and CSV: 6,000-character overlapping chunks, LLM fact extraction on up to 24 chunks, 6 in parallel."
+    },
+    {
+      "stage": "Attachments",
+      "description": "Multimodal chat attachments (up to 5 files, 25 MB per message) on tenant-scoped S3 with fingerprint caching and embedded-image recovery."
+    },
+    {
+      "stage": "Responsible AI and deployment",
+      "description": "Presidio redacts 5 PII entity types before the LLM and restores them in responses; prompt and tool caching; JWT auth, Prometheus, OpenTelemetry; 149 automated tests; deployed on AWS with GitHub Actions CI/CD."
+    }
+  ],
+  "challengesSolutions": [],
+  "results": {
+    "metrics": [
+      {
+        "label": "End-to-end generation time",
+        "display": "-33%",
+        "note": "from the multi-agent orchestrator"
+      },
+      {
+        "label": "REST endpoints",
+        "display": "32"
+      },
+      {
+        "label": "LLM providers",
+        "display": "7"
+      },
+      {
+        "label": "Automated tests",
+        "display": "149"
+      }
+    ],
+    "chart": false
+  },
+  "gallery": [],
+  "resources": [],
+  "limitations": [],
+  "future": []
+}

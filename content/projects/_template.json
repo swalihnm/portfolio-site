@@ -1,0 +1,36 @@
+{
+  "slug": "my-project-slug",
+  "title": "Project title",
+  "summary": "One or two sentences shown on cards and in search results.",
+  "categories": ["Machine Learning"],
+  "type": "professional",
+  "status": "completed",
+  "featured": false,
+  "date": "2025-01",
+  "duration": "3 months",
+  "role": "Your individual role",
+  "technologies": ["Python"],
+  "verified": true,
+  "overview": { "background": "", "problem": "", "context": "", "challenges": "", "why": "" },
+  "objectives": ["Objective one"],
+  "solution": "What was built and why this approach.",
+  "architecture": {
+    "description": "How data flows through the system.",
+    "steps": [
+      { "label": "Data source", "detail": "optional" },
+      { "label": "Model / service", "detail": "optional" },
+      { "label": "Output", "detail": "optional" }
+    ]
+  },
+  "methodology": [{ "stage": "Data preprocessing", "description": "..." }],
+  "challengesSolutions": [{ "challenge": "...", "solution": "..." }],
+  "results": {
+    "summary": "Only verified outcomes.",
+    "metrics": [{ "label": "F1-score", "value": 0.0, "display": "0.00", "note": "optional" }],
+    "chart": false
+  },
+  "contributions": { "mine": ["What you personally did"], "team": ["What the team did"] },
+  "gallery": [{ "type": "image", "src": "/images/projects/my-project-slug/screenshot.png", "alt": "Describe the image", "caption": "optional" }],
+  "resources": [{ "label": "Repository", "url": "https://github.com/...", "kind": "github" }],
+  "future": ["Possible improvement (not yet implemented)"]
+}

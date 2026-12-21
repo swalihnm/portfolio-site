@@ -1,0 +1,460 @@
+[
+  {
+    "category": "Programming languages",
+    "description": null,
+    "items": [
+      {
+        "name": "Python",
+        "projects": []
+      },
+      {
+        "name": "TypeScript",
+        "projects": []
+      },
+      {
+        "name": "SQL",
+        "projects": []
+      }
+    ]
+  },
+  {
+    "category": "Generative AI and Agentic AI",
+    "description": null,
+    "items": [
+      {
+        "name": "Large Language Models",
+        "projects": [
+          "event-execution-platform-ai-planning-assistant",
+          "dubai-property-analyst",
+          "aml-investigation-platform"
+        ]
+      },
+      {
+        "name": "Agentic AI and multi-agent systems",
+        "projects": [
+          "event-execution-platform-ai-planning-assistant",
+          "aml-investigation-platform",
+          "riskdesk"
+        ]
+      },
+      {
+        "name": "Retrieval-Augmented Generation",
+        "projects": [
+          "aml-investigation-platform",
+          "careflow-patient-journey",
+          "riskdesk"
+        ]
+      },
+      {
+        "name": "Model Context Protocol (MCP)",
+        "projects": [
+          "dubai-property-analyst",
+          "aml-investigation-platform",
+          "careflow-patient-journey",
+          "meridian-bank-ai-ops",
+          "riskdesk"
+        ]
+      },
+      {
+        "name": "Tool / function calling",
+        "projects": [
+          "event-execution-platform-ai-planning-assistant",
+          "riskdesk"
+        ]
+      },
+      {
+        "name": "Text-to-SQL",
+        "projects": [
+          "dubai-property-analyst"
+        ]
+      },
+      {
+        "name": "Structured outputs",
+        "projects": []
+      },
+      {
+        "name": "Prompt and context engineering",
+        "projects": []
+      },
+      {
+        "name": "Prompt caching",
+        "projects": []
+      },
+      {
+        "name": "Multimodal and vision LLMs",
+        "projects": []
+      },
+      {
+        "name": "Conversational AI",
+        "projects": []
+      }
+    ]
+  },
+  {
+    "category": "RAG and retrieval",
+    "description": null,
+    "items": [
+      {
+        "name": "Embeddings",
+        "projects": []
+      },
+      {
+        "name": "Vector databases",
+        "projects": []
+      },
+      {
+        "name": "pgvector",
+        "projects": []
+      },
+      {
+        "name": "Azure AI Search",
+        "projects": []
+      },
+      {
+        "name": "Semantic search",
+        "projects": []
+      },
+      {
+        "name": "Hybrid search (BM25)",
+        "projects": []
+      },
+      {
+        "name": "Cross-encoder reranking",
+        "projects": []
+      },
+      {
+        "name": "Document chunking",
+        "projects": []
+      }
+    ]
+  },
+  {
+    "category": "LLM evaluation and safety",
+    "description": null,
+    "items": [
+      {
+        "name": "LLM-as-a-judge",
+        "projects": [
+          "careflow-patient-journey"
+        ]
+      },
+      {
+        "name": "Guardrails and prompt-injection defense",
+        "projects": [
+          "dubai-property-analyst",
+          "aml-investigation-platform",
+          "careflow-patient-journey"
+        ]
+      },
+      {
+        "name": "PII redaction (Microsoft Presidio)",
+        "projects": [
+          "event-execution-platform-ai-planning-assistant",
+          "riskdesk"
+        ]
+      },
+      {
+        "name": "Hallucination detection",
+        "projects": []
+      },
+      {
+        "name": "Human-in-the-loop",
+        "projects": []
+      },
+      {
+        "name": "Responsible AI",
+        "projects": []
+      }
+    ]
+  },
+  {
+    "category": "Voice AI",
+    "description": null,
+    "items": [
+      {
+        "name": "Real-time voice agents",
+        "projects": [
+          "ai-voice-agent-livekit"
+        ]
+      },
+      {
+        "name": "LiveKit Agents",
+        "projects": []
+      },
+      {
+        "name": "Amazon Nova Sonic",
+        "projects": []
+      },
+      {
+        "name": "SIP telephony",
+        "projects": []
+      }
+    ]
+  },
+  {
+    "category": "Natural Language Processing",
+    "description": null,
+    "items": [
+      {
+        "name": "Arabic and multilingual NLP",
+        "projects": []
+      }
+    ]
+  },
+  {
+    "category": "Machine learning and forecasting",
+    "description": null,
+    "items": [
+      {
+        "name": "LightGBM",
+        "projects": [
+          "dubai-property-analyst",
+          "careflow-patient-journey",
+          "supply-chain-intelligence"
+        ]
+      },
+      {
+        "name": "Time-series forecasting",
+        "projects": [
+          "treasury-alm-analytics",
+          "supply-chain-intelligence"
+        ]
+      },
+      {
+        "name": "Explainable AI (SHAP)",
+        "projects": [
+          "dubai-property-analyst",
+          "aml-investigation-platform"
+        ]
+      },
+      {
+        "name": "Optimization (OR-Tools)",
+        "projects": [
+          "skychain-air-cargo-control-tower"
+        ]
+      },
+      {
+        "name": "PyTorch",
+        "projects": []
+      },
+      {
+        "name": "Hugging Face",
+        "projects": []
+      },
+      {
+        "name": "scikit-learn",
+        "projects": []
+      },
+      {
+        "name": "Anomaly detection",
+        "projects": []
+      }
+    ]
+  },
+  {
+    "category": "Data science and analytics",
+    "description": null,
+    "items": [
+      {
+        "name": "A/B testing and uplift modelling",
+        "projects": [
+          "offer-uplift-at-scale"
+        ]
+      },
+      {
+        "name": "Bayesian modelling (PyMC)",
+        "projects": [
+          "marketing-mix-modelling"
+        ]
+      },
+      {
+        "name": "Credit risk scorecards",
+        "projects": [
+          "credit-risk-scorecard-intelligence"
+        ]
+      },
+      {
+        "name": "Market risk (VaR, ES)",
+        "projects": [
+          "riskdesk"
+        ]
+      }
+    ]
+  },
+  {
+    "category": "Frameworks and LLM providers",
+    "description": null,
+    "items": [
+      {
+        "name": "LangGraph",
+        "projects": []
+      },
+      {
+        "name": "LangChain",
+        "projects": []
+      },
+      {
+        "name": "Strands Agents",
+        "projects": []
+      },
+      {
+        "name": "OpenAI",
+        "projects": []
+      },
+      {
+        "name": "Azure OpenAI",
+        "projects": []
+      },
+      {
+        "name": "Anthropic Claude",
+        "projects": []
+      },
+      {
+        "name": "Google Gemini",
+        "projects": []
+      },
+      {
+        "name": "Amazon Bedrock",
+        "projects": []
+      },
+      {
+        "name": "Ollama",
+        "projects": []
+      }
+    ]
+  },
+  {
+    "category": "APIs and software engineering",
+    "description": null,
+    "items": [
+      {
+        "name": "FastAPI",
+        "projects": []
+      },
+      {
+        "name": "Pydantic",
+        "projects": []
+      },
+      {
+        "name": "AsyncIO",
+        "projects": []
+      },
+      {
+        "name": "REST APIs",
+        "projects": []
+      },
+      {
+        "name": "SSE streaming",
+        "projects": []
+      },
+      {
+        "name": "Microservices",
+        "projects": []
+      },
+      {
+        "name": "SQLAlchemy",
+        "projects": []
+      },
+      {
+        "name": "pytest",
+        "projects": []
+      },
+      {
+        "name": "Next.js",
+        "projects": []
+      },
+      {
+        "name": "React",
+        "projects": []
+      },
+      {
+        "name": "Git",
+        "projects": []
+      }
+    ]
+  },
+  {
+    "category": "Databases and data engineering",
+    "description": null,
+    "items": [
+      {
+        "name": "PostgreSQL",
+        "projects": []
+      },
+      {
+        "name": "Redis",
+        "projects": []
+      },
+      {
+        "name": "Kafka",
+        "projects": []
+      },
+      {
+        "name": "dbt",
+        "projects": []
+      },
+      {
+        "name": "Data warehousing",
+        "projects": []
+      },
+      {
+        "name": "NetworkX",
+        "projects": []
+      }
+    ]
+  },
+  {
+    "category": "Cloud, MLOps and LLMOps",
+    "description": null,
+    "items": [
+      {
+        "name": "AWS (ECS Fargate, ECR, S3, CloudWatch, SSM)",
+        "projects": []
+      },
+      {
+        "name": "Azure AI Foundry",
+        "projects": []
+      },
+      {
+        "name": "Bicep (IaC)",
+        "projects": []
+      },
+      {
+        "name": "Docker",
+        "projects": []
+      },
+      {
+        "name": "CI/CD (GitHub Actions)",
+        "projects": []
+      },
+      {
+        "name": "MLflow",
+        "projects": []
+      },
+      {
+        "name": "Prometheus",
+        "projects": []
+      },
+      {
+        "name": "OpenTelemetry",
+        "projects": []
+      },
+      {
+        "name": "Observability",
+        "projects": []
+      }
+    ]
+  },
+  {
+    "category": "Project leadership",
+    "description": null,
+    "items": [
+      {
+        "name": "Module lead, 4-member team",
+        "projects": [
+          "notification-modules-and-workflow-automation"
+        ]
+      }
+    ]
+  }
+]

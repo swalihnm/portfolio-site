@@ -1,0 +1,109 @@
+{
+  "slug": "skychain-air-cargo-control-tower",
+  "title": "SkyChain: Air Cargo Control Tower",
+  "summary": "A digital twin, forecasting models, a CP-SAT optimiser and disruption agents that produce ranked recovery options for a human planner.",
+  "categories": [
+    "Optimization",
+    "Forecasting",
+    "Agentic AI and LLMs"
+  ],
+  "type": "personal",
+  "status": "completed",
+  "featured": false,
+  "date": "2026-10",
+  "technologies": [
+    "Python",
+    "SimPy",
+    "Redpanda",
+    "Kafka",
+    "PostgreSQL",
+    "LightGBM",
+    "OR-Tools",
+    "CP-SAT",
+    "LangGraph",
+    "FastAPI",
+    "Next.js",
+    "Azure Bicep"
+  ],
+  "verified": true,
+  "overview": {
+    "problem": "When a flight is delayed or cancelled, planners must decide for every at-risk shipment whether to wait, rebook or truck, while respecting SLAs, handling rules and contracts.",
+    "context": "A fictional Dubai air-cargo company; BTS, M5 and OpenFlights public data."
+  },
+  "objectives": [
+    "Lower recovery cost versus first-come-first-served",
+    "Explain which constraints were binding",
+    "Audit every recommendation and human decision"
+  ],
+  "solution": "A streaming SimPy twin feeds three forecasting models and a CP-SAT re-allocation optimiser under three objective weightings; agents draft ranked, contract-checked options for human approval; a 500-scenario evaluation lab compares policies using common random numbers and paired bootstrap intervals.",
+  "architecture": {
+    "steps": [
+      {
+        "label": "SimPy digital twin",
+        "detail": "Flights, warehouses, trucks"
+      },
+      {
+        "label": "Kafka stream",
+        "detail": "Postgres state service"
+      },
+      {
+        "label": "Forecasts",
+        "detail": "Delay, demand, ETA"
+      },
+      {
+        "label": "CP-SAT optimiser",
+        "detail": "Hold, rebook or express truck"
+      },
+      {
+        "label": "Agents",
+        "detail": "Ranked options for human approval"
+      }
+    ]
+  },
+  "methodology": [],
+  "challengesSolutions": [],
+  "results": {
+    "summary": "Full pipeline versus first-come-first-served across 500 scenarios.",
+    "metrics": [
+      {
+        "label": "Mean cost reduction",
+        "display": "AED 5,451",
+        "note": "per disruption (~19%); 95% CI -6,115 to -4,804"
+      },
+      {
+        "label": "Delay AUROC",
+        "display": "0.750",
+        "note": "baseline 0.612"
+      },
+      {
+        "label": "ETA MAE",
+        "display": "18.1 h",
+        "note": "baseline 33.1 h"
+      },
+      {
+        "label": "Demand error vs seasonal naive",
+        "display": "-22%"
+      },
+      {
+        "label": "Special-handling violations",
+        "display": "0"
+      }
+    ],
+    "chart": false
+  },
+  "gallery": [],
+  "resources": [
+    {
+      "label": "GitHub repository",
+      "url": "https://github.com/swalihnm/skychain",
+      "kind": "github"
+    }
+  ],
+  "limitations": [
+    "The optimiser saves money partly by accepting more SLA penalties: on-time delivery falls from 53.9% to 49.6%.",
+    "The contract-check layer made no measurable difference versus the optimiser alone.",
+    "Azure infrastructure was never deployed; agents ran rule-based with no LLM configured.",
+    "The delay model is trained on US carriers."
+  ],
+  "future": []
+}

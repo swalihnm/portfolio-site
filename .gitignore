@@ -1,0 +1,19 @@
+node_modules
+.next
+out
+next-env.d.ts
+*.tsbuildinfo
+.env
+.env.*
+!.env.example
+.vercel
+.DS_Store
+coverage
+
+# Local-only working files (not part of the public site)
+CLAUDE.md
+.claude
+CONTENT_CHECKLIST.md
+content/_unverified
+# Resume PDFs stay local until approved; remove this line to publish them
+public/resumes/*.pdf

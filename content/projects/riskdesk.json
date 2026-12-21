@@ -1,0 +1,106 @@
+{
+  "slug": "riskdesk",
+  "title": "RiskDesk: Market-Risk Workbench with Agents",
+  "summary": "A VaR/ES/Greeks/stress/Basel backtest engine with LangGraph agents that investigate limit breaches; a grounding gate and human approval guard every output.",
+  "categories": [
+    "Financial Analytics",
+    "Agentic AI and LLMs"
+  ],
+  "type": "personal",
+  "status": "completed",
+  "featured": false,
+  "date": "2026-11",
+  "technologies": [
+    "Python",
+    "NumPy",
+    "SciPy",
+    "pandas",
+    "LangGraph",
+    "Ollama",
+    "Pydantic",
+    "Presidio",
+    "rank-bm25",
+    "sentence-transformers",
+    "pgvector",
+    "MCP",
+    "Streamlit",
+    "Docker Compose",
+    "GitHub Actions"
+  ],
+  "verified": true,
+  "overview": {
+    "problem": "When a desk breaches a risk limit, an analyst must work out why, find the applicable policy, write it up and route it for approval."
+  },
+  "objectives": [
+    "Automate breach investigation and drafting",
+    "Never let an LLM compute a risk figure",
+    "Never let an agent change a limit or position"
+  ],
+  "solution": "A Python engine computes historical, parametric and Monte Carlo 99% VaR, 97.5% ES, Euler component VaR, stress tests and a Kupiec/Basel backtest. A LangGraph graph triages, attributes, retrieves policy, drafts and validates; a grounding gate blocks any number no tool returned; decisions wait in a named-reviewer approval queue.",
+  "architecture": {
+    "steps": [
+      {
+        "label": "Triage",
+        "detail": "Rank desks/metrics by utilisation"
+      },
+      {
+        "label": "Attribution",
+        "detail": "Component VaR and data-quality test"
+      },
+      {
+        "label": "Policy lookup",
+        "detail": "Hybrid retrieval, max 2 citations"
+      },
+      {
+        "label": "Drafting and validation",
+        "detail": "Grounding, PII, citations, schema"
+      },
+      {
+        "label": "Human approval",
+        "detail": "Named reviewer allowlist"
+      }
+    ]
+  },
+  "methodology": [],
+  "challengesSolutions": [],
+  "results": {
+    "summary": "Real market data, 12 Nov 2026 book.",
+    "metrics": [
+      {
+        "label": "Unsupported figures reaching a reviewer",
+        "display": "0",
+        "note": "every run"
+      },
+      {
+        "label": "Real-book backtest",
+        "display": "3 exceptions",
+        "note": "green zone, Kupiec p = 0.758"
+      },
+      {
+        "label": "Retrieval recall@5",
+        "display": "0.983",
+        "note": "hybrid"
+      },
+      {
+        "label": "Tests",
+        "display": "95"
+      }
+    ],
+    "chart": false
+  },
+  "gallery": [],
+  "resources": [
+    {
+      "label": "GitHub repository",
+      "url": "https://github.com/swalihnm/riskdesk",
+      "kind": "github"
+    }
+  ],
+  "limitations": [
+    "Test scenarios are easy by design; 100% root-cause accuracy should not be over-read.",
+    "The LLM citation judge is weak (kappa 0.098) and there are no human labels yet.",
+    "Realised volatility likely understates option vega risk; Black-Scholes ignores dividends.",
+    "The approval queue has no authentication; CI has not yet run on GitHub."
+  ],
+  "future": []
+}

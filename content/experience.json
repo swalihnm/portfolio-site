@@ -1,0 +1,103 @@
+[
+  {
+    "id": "junior-ai-engineer-innovation-incubator-advisory",
+    "company": "Innovation Incubator Advisory Pvt. Ltd.",
+    "title": "Junior AI Engineer",
+    "duration": "Feb 2026 - Oct 2026",
+    "overview": "Remote role (New York, USA) building production agentic AI systems for a client's event-management product.",
+    "focusAreas": [
+      "Agentic AI",
+      "Multi-agent orchestration",
+      "LLM platform engineering",
+      "Responsible AI",
+      "Team leadership"
+    ],
+    "responsibilities": [
+      "Shipped a production agentic AI platform (FastAPI, Strands Agents SDK) with 32 REST endpoints, tool calling, SSE streaming and 7 LLM providers",
+      "Designed a configuration-driven agent lifecycle (create, publish, clone) so teams launch new agents from PDF/DOCX prompt documents (up to 10 MB) with no code changes",
+      "Deployed to production on AWS (ECS Fargate, ECR, S3, Bedrock) with Docker and GitHub Actions CI/CD, JWT authentication, Prometheus monitoring, OpenTelemetry tracing and 149 automated tests",
+      "Implemented Microsoft Presidio guardrails that redact 5 PII entity types before the LLM and restore them in responses; reduced token costs with prompt and tool caching",
+      "Developed a multimodal LLM floor-plan generator pairing an LLM planner with a deterministic geometry engine (under 100 ms)",
+      "Engineered a map-reduce document pipeline (6,000-character chunks, up to 24 chunks, 6 in parallel)",
+      "Enabled multimodal chat attachments (up to 5 files and 25 MB per message) on tenant-scoped S3 storage"
+    ],
+    "technologies": [
+      "Python",
+      "FastAPI",
+      "Strands Agents SDK",
+      "AWS Bedrock",
+      "ECS Fargate",
+      "S3",
+      "Docker",
+      "GitHub Actions",
+      "Prometheus",
+      "OpenTelemetry",
+      "Microsoft Presidio"
+    ],
+    "contributions": [
+      "Architected a multi-agent orchestrator across the generation workflow",
+      "Led a 4-member team (2 front-end, 2 back-end) as Module Lead for the Notification Module, owning technical planning and delivery to production"
+    ],
+    "achievements": [
+      "Cut end-to-end generation time by 33%"
+    ],
+    "relatedProjects": [
+      "event-execution-platform-ai-planning-assistant",
+      "notification-modules-and-workflow-automation"
+    ],
+    "details": null
+  },
+  {
+    "id": "ai-ml-engineer-intern-innovation-incubator-advisory",
+    "company": "Innovation Incubator Advisory Pvt. Ltd.",
+    "title": "AI/ML Engineer Intern",
+    "duration": "Aug 2025 - Feb 2026",
+    "overview": null,
+    "focusAreas": [
+      "Real-time voice AI",
+      "Telephony agents"
+    ],
+    "responsibilities": [
+      "Launched a real-time voice AI assistant (LiveKit, Amazon Nova Sonic) with responses under 5 seconds",
+      "Built an AI calling agent on NVIDIA PersonaPlex and SIP telephony"
+    ],
+    "technologies": [
+      "LiveKit",
+      "Amazon Nova Sonic",
+      "NVIDIA PersonaPlex",
+      "SIP"
+    ],
+    "contributions": [],
+    "achievements": [
+      "Voice assistant reached production within 6 months"
+    ],
+    "relatedProjects": [
+      "ai-voice-agent-livekit"
+    ],
+    "details": null
+  },
+  {
+    "id": "data-science-intern-ust-global",
+    "company": "UST Global",
+    "title": "Data Science Intern",
+    "duration": "Nov 2023 - Jan 2024",
+    "overview": "Trivandrum, India.",
+    "focusAreas": [
+      "Machine learning",
+      "Sleep apnea detection"
+    ],
+    "responsibilities": [
+      "Benchmarked 2 machine learning models for sleep apnea detection using physiological features",
+      "Created an end-to-end ML pipeline from preprocessing to evaluation"
+    ],
+    "technologies": [],
+    "contributions": [],
+    "achievements": [
+      "Reduced experimentation time by 21%"
+    ],
+    "relatedProjects": [
+      "sleep-apnea-detection-machine-learning"
+    ],
+    "details": null
+  }
+]

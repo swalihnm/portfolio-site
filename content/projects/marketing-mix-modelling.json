@@ -1,0 +1,75 @@
+{
+  "slug": "marketing-mix-modelling",
+  "title": "Marketing Mix Modelling and Customer Economics",
+  "summary": "A Bayesian MMM validated against known truth, a posterior-based budget allocator, CLV, geo-lift design and causal checks.",
+  "categories": [
+    "Business Analytics",
+    "Optimization",
+    "Data Science"
+  ],
+  "type": "personal",
+  "status": "completed",
+  "featured": false,
+  "date": "2026-10",
+  "technologies": [
+    "Python",
+    "PyMC",
+    "ArviZ",
+    "SciPy",
+    "DuckDB",
+    "lifetimes",
+    "FastAPI",
+    "Streamlit"
+  ],
+  "verified": true,
+  "overview": {
+    "problem": "Marketers need to know where the next pound should go, with uncertainty, not an R-squared."
+  },
+  "objectives": [
+    "Prove the model recovers known parameters",
+    "Reallocate budget with uncertainty bands",
+    "Cross-check with causal methods"
+  ],
+  "solution": "A ground-truth simulator, a PyMC model with adstock and Hill saturation, an allocator over 300 posterior draws, plus DiD, IV/2SLS and geo-lift designs.",
+  "methodology": [],
+  "challengesSolutions": [],
+  "results": {
+    "summary": "Headline validation results are on simulated data by design.",
+    "metrics": [
+      {
+        "label": "Parameters recovered in 90% HDI",
+        "display": "16/16"
+      },
+      {
+        "label": "Budget reallocation (simulated)",
+        "display": "+£63,958/week",
+        "note": "90% CI £35,817-£92,071"
+      },
+      {
+        "label": "DiD error",
+        "display": "3.2%",
+        "note": "naive before/after: 70.9%"
+      },
+      {
+        "label": "IV error",
+        "display": "0.14%",
+        "note": "OLS: 14.8%"
+      }
+    ],
+    "chart": false
+  },
+  "gallery": [],
+  "resources": [
+    {
+      "label": "GitHub repository",
+      "url": "https://github.com/swalihnm/marketing-intelligence",
+      "kind": "github"
+    }
+  ],
+  "limitations": [
+    "The real-data MMM fit failed (r-hat 3.43), diagnosed as heavy zero-spend weeks.",
+    "The CLV model did not beat the naive baseline.",
+    "Channel CAC values are synthetic."
+  ],
+  "future": []
+}

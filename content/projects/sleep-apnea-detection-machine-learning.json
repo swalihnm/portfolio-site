@@ -1,0 +1,42 @@
+{
+  "slug": "sleep-apnea-detection-machine-learning",
+  "title": "Sleep Apnea Detection Using Machine Learning",
+  "summary": "An end-to-end ML pipeline benchmarking two models for sleep apnea detection from physiological features, built during a data science internship at UST Global.",
+  "categories": [
+    "Machine Learning"
+  ],
+  "type": "professional",
+  "status": "completed",
+  "featured": false,
+  "date": "2023-11",
+  "duration": "Nov 2023 - Jan 2024",
+  "role": "Data Science Intern",
+  "technologies": [],
+  "verified": true,
+  "objectives": [],
+  "methodology": [
+    {
+      "stage": "Pipeline",
+      "description": "Preprocessing through evaluation, benchmarking 2 machine learning models on physiological features."
+    }
+  ],
+  "challengesSolutions": [],
+  "results": {
+    "metrics": [
+      {
+        "label": "Experimentation time",
+        "display": "-21%",
+        "note": "from the end-to-end pipeline"
+      },
+      {
+        "label": "Models benchmarked",
+        "display": "2"
+      }
+    ],
+    "chart": false
+  },
+  "gallery": [],
+  "resources": [],
+  "limitations": [],
+  "future": []
+}

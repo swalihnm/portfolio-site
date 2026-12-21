@@ -1,0 +1,76 @@
+{
+  "slug": "credit-risk-scorecard-intelligence",
+  "title": "Credit Risk Scorecard and Portfolio Decision Intelligence",
+  "summary": "A calibrated PD scorecard, a LightGBM challenger, IFRS 9 ECL under macro stress and an approval-cutoff optimiser.",
+  "categories": [
+    "Financial Analytics",
+    "Machine Learning",
+    "Optimization"
+  ],
+  "type": "personal",
+  "status": "completed",
+  "featured": false,
+  "date": "2026-10",
+  "technologies": [
+    "Python",
+    "DuckDB",
+    "optbinning",
+    "scikit-learn",
+    "statsmodels",
+    "LightGBM",
+    "SHAP",
+    "FastAPI",
+    "Docker",
+    "SQL"
+  ],
+  "verified": true,
+  "overview": {
+    "problem": "A credit policy needs more than a classifier: interpretable scores with reason codes, quantified loss impact and a cutoff set against business constraints."
+  },
+  "objectives": [
+    "Build an interpretable scorecard with a challenger",
+    "Quantify portfolio ECL under stress",
+    "Optimise the approval cutoff under explicit constraints"
+  ],
+  "solution": "WOE/IV scorecard (14 characteristics, 600 points at 50:1 odds) with calibration, reject inference and reason codes; a hazard model with macro covariates; an IFRS 9 three-stage ECL engine; a constrained cutoff optimiser reporting shadow prices.",
+  "methodology": [],
+  "challengesSolutions": [],
+  "results": {
+    "metrics": [
+      {
+        "label": "Scorecard test Gini",
+        "display": "0.497",
+        "note": "307,511 real applications"
+      },
+      {
+        "label": "LightGBM challenger Gini",
+        "display": "0.538"
+      },
+      {
+        "label": "Optimal cutoff",
+        "display": "565",
+        "note": "55.0% approval"
+      },
+      {
+        "label": "ECL",
+        "display": "$27.8M to $96.8M",
+        "note": "baseline to severely adverse"
+      }
+    ],
+    "chart": false
+  },
+  "gallery": [],
+  "resources": [
+    {
+      "label": "GitHub repository",
+      "url": "https://github.com/swalihnm/credit-risk-scorecard-intelligence",
+      "kind": "github"
+    }
+  ],
+  "limitations": [
+    "The Fannie Mae panel and the reject pool are synthetic.",
+    "The Power BI file is designed but not assembled.",
+    "No CI."
+  ],
+  "future": []
+}

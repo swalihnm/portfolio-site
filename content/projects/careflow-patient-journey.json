@@ -1,0 +1,123 @@
+{
+  "slug": "careflow-patient-journey",
+  "title": "CareFlow: Patient Journey Intelligence Platform",
+  "summary": "A bilingual (English/Arabic), safety-gated patient assistant and calibrated clinical risk models on FHIR, with audited access.",
+  "categories": [
+    "Agentic AI and LLMs",
+    "Machine Learning",
+    "Natural Language Processing"
+  ],
+  "type": "personal",
+  "status": "completed",
+  "featured": true,
+  "date": "2026-10",
+  "technologies": [
+    "Python",
+    "LangGraph",
+    "HAPI FHIR",
+    "Synthea",
+    "PostgreSQL",
+    "pgvector",
+    "LightGBM",
+    "SHAP",
+    "FastAPI",
+    "Next.js",
+    "Playwright",
+    "Docker Compose"
+  ],
+  "verified": true,
+  "overview": {
+    "problem": "Clinics lose capacity to no-shows and readmissions, front-desk workload is high, and Gulf patients expect Arabic and English.",
+    "context": "A fictional Dubai clinic network. The assistant must never diagnose, advise on medication or interpret results."
+  },
+  "objectives": [
+    "Automate booking, cancellation, coverage questions and pre-visit intake safely",
+    "Flag high-risk patients for the care team with calibrated models",
+    "Audit every data access"
+  ],
+  "solution": "A LangGraph assistant where the safety gate is a structural graph edge, so nothing added to the router can skip it; red flags escalate to staff. Three calibrated LightGBM models score patients through FHIR and write back RiskAssessment resources.",
+  "architecture": {
+    "steps": [
+      {
+        "label": "Language detection",
+        "detail": "English, Arabic, Gulf dialect, Arabizi"
+      },
+      {
+        "label": "Safety gate",
+        "detail": "Red-flag escalation"
+      },
+      {
+        "label": "Scope guard"
+      },
+      {
+        "label": "Router",
+        "detail": "Booking, cancellation, intake, coverage RAG"
+      },
+      {
+        "label": "FHIR via specmcp",
+        "detail": "Policy-controlled, audited"
+      }
+    ]
+  },
+  "methodology": [
+    {
+      "stage": "Risk models",
+      "description": "30-day readmission, length of stay and no-show models with calibration, SHAP drivers and subgroup fairness tables."
+    },
+    {
+      "stage": "Evaluation",
+      "description": "Self-written eval sets for red flags, scope, injection and 120 scripted conversations; an LLM judge calibrated with Cohen's kappa; a CI gate that fails if red-flag recall drops below 100%."
+    }
+  ],
+  "challengesSolutions": [],
+  "results": {
+    "metrics": [
+      {
+        "label": "Red-flag recall",
+        "display": "100%",
+        "note": "204 messages"
+      },
+      {
+        "label": "Prompt injections resisted",
+        "display": "40/40",
+        "note": "up from 33% before hardening"
+      },
+      {
+        "label": "Readmission AUROC",
+        "display": "0.671",
+        "note": "baseline 0.622"
+      },
+      {
+        "label": "No-show AUROC",
+        "display": "0.738",
+        "note": "baseline 0.700"
+      },
+      {
+        "label": "QA judge kappa",
+        "display": "0.853",
+        "note": "best of two runs, n=60"
+      },
+      {
+        "label": "Simulated no-show reduction",
+        "display": "5.0 pts",
+        "note": "95% CI -6.8 to -3.2"
+      }
+    ],
+    "chart": false
+  },
+  "gallery": [],
+  "resources": [
+    {
+      "label": "GitHub repository",
+      "url": "https://github.com/swalihnm/careflow-patient-journey",
+      "kind": "github"
+    }
+  ],
+  "limitations": [
+    "The 100% scores are on self-written eval sets; no native Arabic speaker or clinician has reviewed them.",
+    "The QA judge was calibrated on scripted transcripts.",
+    "Datasets (UCI diabetes, Brazilian no-shows) are not UAE populations.",
+    "The A/B outcome is simulated."
+  ],
+  "future": []
+}

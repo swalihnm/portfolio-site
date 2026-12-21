@@ -1,0 +1,43 @@
+{
+  "slug": "ai-voice-agent-livekit",
+  "title": "AI Voice Agent Using LiveKit",
+  "summary": "A real-time voice AI assistant and an AI calling agent, built during the AI/ML engineering internship.",
+  "categories": [
+    "Artificial Intelligence",
+    "Agentic AI and LLMs"
+  ],
+  "type": "professional",
+  "status": "completed",
+  "featured": false,
+  "date": "2025-08",
+  "duration": "Aug 2025 - Feb 2026",
+  "role": "AI/ML Engineer Intern",
+  "technologies": [
+    "LiveKit",
+    "Amazon Nova Sonic",
+    "NVIDIA PersonaPlex",
+    "SIP telephony"
+  ],
+  "verified": true,
+  "objectives": [],
+  "solution": "A real-time voice assistant on LiveKit and Amazon Nova Sonic with responses under 5 seconds, which reached production within 6 months, plus an AI calling agent on NVIDIA PersonaPlex and SIP telephony.",
+  "methodology": [],
+  "challengesSolutions": [],
+  "results": {
+    "metrics": [
+      {
+        "label": "Response time",
+        "display": "< 5 s"
+      },
+      {
+        "label": "Time to production",
+        "display": "within 6 months"
+      }
+    ],
+    "chart": false
+  },
+  "gallery": [],
+  "resources": [],
+  "limitations": [],
+  "future": []
+}
