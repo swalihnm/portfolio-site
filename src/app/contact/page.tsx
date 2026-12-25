@@ -17,11 +17,11 @@ export default function Contact() {
     <>
       <PageHeader title="Contact" intro={p.availability} />
       <Container className="py-10">
-        <div className="grid max-w-3xl gap-4 sm:grid-cols-2">
+        <div className="grid max-w-3xl grid-cols-1 gap-4 sm:grid-cols-2">
           {rows.map(({ icon: Icon, label, text, href, external }) => (
             <Card key={label}>
               <a href={href} {...(external ? { target: "_blank", rel: "noopener noreferrer" } : {})} className="flex items-center gap-3 hover:text-accent">
-                <Icon size={20} aria-hidden /><span><span className="block text-xs text-muted">{label}</span>{text}</span>
+                <Icon size={20} aria-hidden className="shrink-0" /><span className="min-w-0 break-all"><span className="block text-xs text-muted">{label}</span>{text}</span>
               </a>
             </Card>
           ))}

@@ -6,7 +6,7 @@ import { filterProjects, type SortKey } from "@/lib/filter";
 import { ProjectCard } from "./project-card";
 import { Empty } from "./ui";
 
-const sel = "w-full rounded-lg border border-line bg-surface px-3 py-2 text-sm";
+const sel = "min-h-11 w-full rounded-lg border border-line bg-surface px-3 py-2 text-base sm:text-sm";
 
 export function ProjectExplorer({ projects }: { projects: Project[] }) {
   const [query, setQuery] = useState("");
@@ -26,11 +26,11 @@ export function ProjectExplorer({ projects }: { projects: Project[] }) {
 
   return (
     <div>
-      <form role="search" aria-label="Filter projects" onSubmit={(e) => e.preventDefault()} className="mb-6 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
-        <div className="relative sm:col-span-2 lg:col-span-4">
+      <form role="search" aria-label="Filter projects" onSubmit={(e) => e.preventDefault()} className="mb-6 grid grid-cols-2 gap-3 lg:grid-cols-4">
+        <div className="relative col-span-2 lg:col-span-4">
           <label htmlFor="q" className="sr-only">Search projects</label>
           <Search size={16} aria-hidden className="pointer-events-none absolute left-3 top-1/2 -translate-y-1/2 text-muted" />
-          <input id="q" type="search" value={query} onChange={(e) => setQuery(e.target.value)} placeholder="Search projects, categories or technologies" className={`${sel} pl-9`} />
+          <input id="q" type="search" value={query} onChange={(e) => setQuery(e.target.value)} placeholder="Search projects" className={`${sel} pl-9`} />
         </div>
         <div>
           <label htmlFor="cat" className="mb-1 block text-xs text-muted">Category</label>

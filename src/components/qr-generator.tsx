@@ -66,7 +66,7 @@ export function QrGenerator({ siteUrl, targets }: { siteUrl: string; targets: Ta
         )}
         <div>
           <label htmlFor="qr-target" className="mb-1 block text-sm text-muted">QR destination</label>
-          <select id="qr-target" value={path} onChange={(e) => setPath(e.target.value)} className="w-full rounded-lg border border-line bg-surface px-3 py-2 text-sm">
+          <select id="qr-target" value={path} onChange={(e) => setPath(e.target.value)} className="min-h-11 w-full rounded-lg border border-line bg-surface px-3 py-2 text-base sm:text-sm">
             <option value="">Portfolio home (primary QR code)</option>
             {targets.map((t) => <option key={t.path} value={t.path}>{t.label}</option>)}
           </select>

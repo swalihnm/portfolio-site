@@ -48,7 +48,7 @@ export default async function ProjectPage({ params }: { params: Promise<Params> 
           <h1 className="text-3xl font-semibold tracking-tight sm:text-4xl">{p.title}</h1>
           <p className="mt-3 text-lg text-muted">{p.summary}</p>
           {meta.length > 0 && (
-            <dl className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+            <dl className="mt-6 grid grid-cols-2 gap-3 sm:gap-4 lg:grid-cols-4">
               {meta.map(([k, v]) => <Card key={k}><dt className="text-xs text-muted">{k}</dt><dd className="mt-1 font-medium">{v}</dd></Card>)}
             </dl>
           )}
@@ -68,7 +68,7 @@ export default async function ProjectPage({ params }: { params: Promise<Params> 
         {p.results && (
           <Block title="Results and achievements">
             {p.results.summary && <p className="mb-4">{p.results.summary}</p>}
-            {p.results.metrics.length > 0 && <dl className="grid gap-4 sm:grid-cols-3">{p.results.metrics.map((m) => <Card key={m.label}><dd className="text-2xl font-semibold text-accent">{m.display}</dd><dt className="text-sm text-muted">{m.label}</dt>{m.note && <p className="mt-1 text-xs text-muted">{m.note}</p>}</Card>)}</dl>}
+            {p.results.metrics.length > 0 && <dl className="grid grid-cols-2 gap-3 sm:gap-4 sm:grid-cols-3">{p.results.metrics.map((m) => <Card key={m.label}><dd className="text-2xl font-semibold text-accent">{m.display}</dd><dt className="text-sm text-muted">{m.label}</dt>{m.note && <p className="mt-1 text-xs text-muted">{m.note}</p>}</Card>)}</dl>}
             {plotted.length > 1 && <div className="mt-6"><MetricsChart data={plotted} /></div>}
           </Block>
         )}

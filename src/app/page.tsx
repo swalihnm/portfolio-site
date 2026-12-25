@@ -36,7 +36,7 @@ export default function Home() {
     <>
       <JsonLd data={{ "@context": "https://schema.org", "@type": "ProfilePage", mainEntity: person }} />
       <section className="border-b border-line">
-        <Container className="grid items-center gap-10 py-14 sm:py-20 md:grid-cols-[1fr_auto]">
+        <Container className="grid items-center gap-8 py-10 sm:py-20 md:grid-cols-[1fr_auto] md:gap-10">
           <Reveal>
             <div>
               <p className="mb-4 inline-flex items-center gap-2 rounded-full border border-line bg-surface px-3 py-1 text-sm text-muted">
@@ -46,7 +46,7 @@ export default function Home() {
               <p className="mt-3 text-xl text-accent sm:text-2xl">{profile.headline}</p>
               <p className="mt-5 max-w-2xl text-lg text-muted">{profile.intro}</p>
               <p className="mt-4 inline-flex items-center gap-2 text-sm text-muted"><MapPin size={16} aria-hidden />{profile.location}</p>
-              <div className="mt-7 flex flex-wrap gap-3">
+              <div className="mt-7 grid gap-3 sm:flex sm:flex-wrap">
                 <ButtonLink href="/projects">View projects <ArrowRight size={16} aria-hidden /></ButtonLink>
                 <ButtonLink href={resumes[0] ? `/resumes/${resumes[0].file}` : "/resume"} variant="secondary"><Download size={16} aria-hidden />Download resume</ButtonLink>
                 <ButtonLink href="/contact" variant="secondary"><Send size={16} aria-hidden />Contact me</ButtonLink>
@@ -54,11 +54,11 @@ export default function Home() {
               <div className="mt-5"><ContactButtons profile={{ ...profile, email: null, phone: null }} /></div>
             </div>
           </Reveal>
-          <div className="mx-auto md:mx-0">
+          <div className="order-first md:order-none">
             {profile.photo ? (
-              <Image src={profile.photo} alt={`Portrait of ${profile.name}`} width={288} height={288} priority className="h-56 w-56 rounded-2xl border border-line object-cover object-top md:h-72 md:w-72" />
+              <Image src={profile.photo} alt={`Portrait of ${profile.name}`} width={288} height={288} priority className="h-36 w-36 rounded-2xl border border-line object-cover object-top sm:h-56 sm:w-56 md:h-72 md:w-72" />
             ) : (
-              <div role="img" aria-label={`${profile.name} monogram`} className="flex h-56 w-56 items-center justify-center rounded-2xl border border-line bg-surface-2 text-6xl font-semibold text-accent md:h-72 md:w-72">{initials}</div>
+              <div role="img" aria-label={`${profile.name} monogram`} className="flex h-36 w-36 items-center justify-center rounded-2xl border border-line bg-surface-2 text-5xl font-semibold text-accent sm:h-56 sm:w-56 sm:text-6xl md:h-72 md:w-72">{initials}</div>
             )}
           </div>
         </Container>

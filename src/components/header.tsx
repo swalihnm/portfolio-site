@@ -23,7 +23,7 @@ export function Header({ name }: { name: string }) {
         </nav>
         <div className="flex items-center gap-2">
           <ThemeToggle />
-          <button type="button" className="inline-flex h-9 w-9 items-center justify-center rounded-lg border border-line lg:hidden" aria-expanded={open} aria-controls="mobile-nav" aria-label={open ? "Close menu" : "Open menu"} onClick={() => setOpen((o) => !o)}>
+          <button type="button" className="inline-flex h-10 w-10 items-center justify-center rounded-lg border border-line lg:hidden" aria-expanded={open} aria-controls="mobile-nav" aria-label={open ? "Close menu" : "Open menu"} onClick={() => setOpen((o) => !o)}>
             {open ? <X size={18} aria-hidden /> : <Menu size={18} aria-hidden />}
           </button>
         </div>
