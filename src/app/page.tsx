@@ -64,16 +64,6 @@ export default function Home() {
         </Container>
       </section>
 
-      {profile.achievements.length > 0 && (
-        <Section title="Selected achievements" eyebrow="Verified results">
-          <dl className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-            {profile.achievements.map((a) => (
-              <Card key={a.label}><dd className="text-3xl font-semibold text-accent">{a.value}</dd><dt className="mt-1 text-sm text-muted">{a.label}</dt></Card>
-            ))}
-          </dl>
-        </Section>
-      )}
-
       <Section title="Experience" eyebrow="Career" action={<Link href="/experience" className="text-sm text-accent underline underline-offset-4">Full timeline</Link>}>
         <ol className="grid gap-4 md:grid-cols-2 lg:grid-cols-4">
           {experience.map((e) => (
@@ -91,6 +81,16 @@ export default function Home() {
           </Card>
         ))}
       </Section>
+
+      {profile.achievements.length > 0 && (
+        <Section title="Selected achievements" eyebrow="Verified results">
+          <dl className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+            {profile.achievements.map((a) => (
+              <Card key={a.label}><dd className="text-3xl font-semibold text-accent">{a.value}</dd><dt className="mt-1 text-sm text-muted">{a.label}</dt></Card>
+            ))}
+          </dl>
+        </Section>
+      )}
 
       {skills.length > 0 && (
         <Section title="Core skills" eyebrow="Capabilities" action={<Link href="/skills" className="text-sm text-accent underline underline-offset-4">All skills</Link>}>
