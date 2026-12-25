@@ -39,19 +39,19 @@
     },
     {
       "stage": "Multi-agent orchestration",
-      "description": "An orchestrator coordinates specialised agents across the generation workflow."
+      "description": "An orchestrator of specialized agents, cutting end-to-end generation time by 33%."
     },
     {
       "stage": "Floor-plan generator",
-      "description": "A multimodal LLM planner (1K vs 16K output-token budget) paired with a deterministic geometry engine placing zones, tables and chairs in under 100 ms."
+      "description": "A multimodal LLM floor-plan generator whose geometry engine places items in under 100 ms."
     },
     {
       "stage": "Document pipeline",
-      "description": "Map-reduce over PDF, DOCX and CSV: 6,000-character overlapping chunks, LLM fact extraction on up to 24 chunks, 6 in parallel."
+      "description": "Map-reduce document pipeline for large PDF, DOCX and CSV files, running LLM fact extraction on up to 24 chunks, 6 in parallel."
     },
     {
       "stage": "Attachments",
-      "description": "Multimodal chat attachments (up to 5 files, 25 MB per message) on tenant-scoped S3 with fingerprint caching and embedded-image recovery."
+      "description": "Multimodal chat attachments on tenant-scoped S3 storage."
     },
     {
       "stage": "Responsible AI and deployment",
