@@ -13,12 +13,13 @@
       "Team leadership"
     ],
     "responsibilities": [
-      "Shipped a production agentic AI platform (FastAPI, Strands Agents SDK) for a client's event-management product, with 32 REST endpoints, tool calling, SSE streaming and 7 LLM providers",
-      "Designed a configuration-driven agent lifecycle (create, publish, clone) that lets teams launch new agents from PDF/DOCX prompt documents (up to 10 MB) with no code changes",
-      "Deployed the platform to production on AWS (ECS Fargate, ECR, S3, Bedrock) with Docker and GitHub Actions CI/CD, adding JWT authentication, Prometheus monitoring, OpenTelemetry tracing and 149 automated tests",
-      "Implemented responsible-AI guardrails with Microsoft Presidio that redact 5 PII entity types before they reach the LLM and restore them in responses, and cut token costs with prompt and tool caching",
-      "Produced a multimodal LLM floor-plan generator whose geometry engine places items in under 100 ms",
-      "Engineered a map-reduce document pipeline for large PDF, DOCX and CSV files, running LLM fact extraction on up to 24 chunks, 6 in parallel, plus multimodal chat attachments on tenant-scoped S3 storage"
+      "Shipped a production agentic AI platform (FastAPI, Strands Agents SDK) with 32 REST endpoints, tool calling, SSE streaming and 7 LLM providers",
+      "Designed a configuration-driven agent lifecycle (create, publish, clone) so teams launch new agents from PDF/DOCX prompt documents (up to 10 MB) with no code changes",
+      "Deployed to production on AWS (ECS Fargate, ECR, S3, Bedrock) with Docker and GitHub Actions CI/CD, JWT authentication, Prometheus monitoring, OpenTelemetry tracing and 149 automated tests",
+      "Implemented Microsoft Presidio guardrails that redact 5 PII entity types before the LLM and restore them in responses; reduced token costs with prompt and tool caching",
+      "Developed a multimodal LLM floor-plan generator pairing an LLM planner with a deterministic geometry engine (under 100 ms)",
+      "Engineered a map-reduce document pipeline (6,000-character chunks, up to 24 chunks, 6 in parallel)",
+      "Enabled multimodal chat attachments (up to 5 files and 25 MB per message) on tenant-scoped S3 storage"
     ],
     "technologies": [
       "Python",
@@ -34,8 +35,8 @@
       "Microsoft Presidio"
     ],
     "contributions": [
-      "Architected a multi-agent orchestrator of specialized agents",
-      "Led a cross-functional team of 4 (front-end, back-end) as Module Lead for the Notification Module"
+      "Architected a multi-agent orchestrator across the generation workflow",
+      "Led a 4-member team (2 front-end, 2 back-end) as Module Lead for the Notification Module, owning technical planning and delivery to production"
     ],
     "achievements": [
       "Cut end-to-end generation time by 33%"
@@ -54,19 +55,17 @@
     "overview": null,
     "focusAreas": [
       "Real-time voice AI",
-      "Telephony agents",
-      "Speech-to-speech"
+      "Telephony agents"
     ],
     "responsibilities": [
-      "Launched a real-time voice AI assistant with LiveKit and Amazon Nova Sonic, delivering responses under 1 second and reaching production within 6 months",
-      "Developed an AI calling agent on NVIDIA PersonaPlex, a full-duplex speech-to-speech model",
-      "Integrated SIP telephony for inbound and outbound calls, connecting the calling agent to phone networks"
+      "Launched a real-time voice AI assistant (LiveKit, Amazon Nova Sonic) with responses under 5 seconds",
+      "Built an AI calling agent on NVIDIA PersonaPlex and SIP telephony"
     ],
     "technologies": [
       "LiveKit",
       "Amazon Nova Sonic",
       "NVIDIA PersonaPlex",
-      "SIP telephony"
+      "SIP"
     ],
     "contributions": [],
     "achievements": [
@@ -78,47 +77,10 @@
     "details": null
   },
   {
-    "id": "ai-ml-engineer-lanora-enterprises",
-    "company": "Lanora Enterprises",
-    "title": "AI/ML Engineer",
-    "duration": "Dec 2024 - Aug 2025",
-    "overview": "Chennai, India.",
-    "focusAreas": [
-      "LLM fine-tuning",
-      "Inference optimization",
-      "Model serving and MLOps"
-    ],
-    "responsibilities": [
-      "Fine-tuned open-source LLMs for domain-specific applications using LoRA, QLoRA and PEFT, evaluating model accuracy, inference latency, throughput and resource utilization",
-      "Built model training pipelines with PyTorch and Hugging Face, covering dataset preparation, preprocessing, training, evaluation and benchmarking",
-      "Optimized LLM inference (vLLM, NVIDIA CUDA) with quantization, dynamic batching and GPU memory tuning",
-      "Served models via scalable FastAPI and Docker inference APIs on Azure Kubernetes Service (AKS), using Azure ML, MLflow and GitHub Actions for experiment tracking, model versioning and deployment"
-    ],
-    "technologies": [
-      "LoRA",
-      "QLoRA",
-      "PEFT",
-      "PyTorch",
-      "Hugging Face",
-      "vLLM",
-      "NVIDIA CUDA",
-      "FastAPI",
-      "Docker",
-      "Azure Kubernetes Service",
-      "Azure ML",
-      "MLflow",
-      "GitHub Actions"
-    ],
-    "contributions": [],
-    "achievements": [],
-    "relatedProjects": [],
-    "details": null
-  },
-  {
     "id": "data-science-intern-ust-global",
     "company": "UST Global",
     "title": "Data Science Intern",
-    "duration": "Nov 2023 - Feb 2024",
+    "duration": "Nov 2023 - Jan 2024",
     "overview": "Trivandrum, India.",
     "focusAreas": [
       "Machine learning",

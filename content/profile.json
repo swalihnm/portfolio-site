@@ -6,7 +6,7 @@
     "Data Scientist",
     "Analytics Professional"
   ],
-  "intro": "AI Engineer with 2+ years of AI and machine learning experience designing, developing and deploying production-grade LLM applications, autonomous AI agents and agentic workflows. Specializes in multi-agent orchestration, RAG pipelines, LLM fine-tuning and voice AI, with a focus on evaluation, guardrails and observability.",
+  "intro": "AI Engineer with 1+ year of experience building and deploying production LLM systems, specializing in agentic AI, multi-agent orchestration, RAG and real-time voice AI, with a data science and business analytics foundation.",
   "location": "Dubai, United Arab Emirates",
   "availability": "Available immediately",
   "phone": "+971555371395",
@@ -16,7 +16,7 @@
   "photo": "/images/profile.jpg",
   "about": [
     "I am an AI Engineer based in Dubai, completing an Integrated M.Tech in Computer Science and Engineering (Business Analytics) at VIT Chennai. I work across agentic AI, RAG, voice AI, machine learning and analytics, with a focus on evaluation, guardrails, observability and production reliability.",
-    "Professionally, I have shipped a production agentic AI platform for a client's event-management product on AWS, launched a real-time voice assistant and an AI calling agent, led a team of four as Module Lead for a notification module, fine-tuned and served open-source LLMs at Lanora Enterprises, and earlier benchmarked sleep apnea detection models during a data science internship at UST Global.",
+    "Professionally, I have shipped a production agentic AI platform for a client's event-management product on AWS, launched a real-time voice assistant, led a four-member team as Module Lead for a notification module, and earlier benchmarked sleep apnea detection models during a data science internship at UST Global.",
     "Outside client work I build end-to-end projects in banking, healthcare, logistics and marketing analytics. A recurring theme is a decision, not just a model: each project ends in something a business can act on, is measured against a naive baseline, and reports its misses and limitations openly. In AI systems I add a trust layer: tamper-evident audit logs, SQL guards, grounding checks, and human approval for consequential decisions.",
     "I am interested in AI engineering and applied data science roles where business problems meet production systems, particularly in the UAE and the wider Gulf region."
   ],

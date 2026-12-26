@@ -65,7 +65,7 @@ export default function Home() {
       </section>
 
       <Section title="Experience" eyebrow="Career" action={<Link href="/experience" className="text-sm text-accent underline underline-offset-4">Full timeline</Link>}>
-        <ol className="grid gap-4 md:grid-cols-2 lg:grid-cols-4">
+        <ol className="grid gap-4 md:grid-cols-3">
           {experience.map((e) => (
             <li key={e.id}><Card className="h-full"><p className="font-medium">{e.title}</p><p className="text-sm text-muted">{e.company}</p>{e.duration && <p className="mt-1 text-sm text-muted">{e.duration}</p>}</Card></li>
           ))}
