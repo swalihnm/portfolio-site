@@ -248,6 +248,18 @@
       {
         "name": "Anomaly detection",
         "projects": []
+      },
+      {
+        "name": "LLM fine-tuning (LoRA, QLoRA, PEFT)",
+        "projects": []
+      },
+      {
+        "name": "Quantization",
+        "projects": []
+      },
+      {
+        "name": "NVIDIA CUDA",
+        "projects": []
       }
     ]
   },
@@ -319,6 +331,10 @@
       },
       {
         "name": "Ollama",
+        "projects": []
+      },
+      {
+        "name": "vLLM",
         "projects": []
       }
     ]
@@ -400,6 +416,18 @@
       {
         "name": "NetworkX",
         "projects": []
+      },
+      {
+        "name": "PySpark",
+        "projects": [
+          "offer-uplift-at-scale"
+        ]
+      },
+      {
+        "name": "Hive",
+        "projects": [
+          "offer-uplift-at-scale"
+        ]
       }
     ]
   },
@@ -412,7 +440,7 @@
         "projects": []
       },
       {
-        "name": "Azure AI Foundry",
+        "name": "Azure (AI Foundry, Machine Learning, AKS)",
         "projects": []
       },
       {
@@ -441,6 +469,14 @@
       },
       {
         "name": "Observability",
+        "projects": []
+      },
+      {
+        "name": "Kubernetes",
+        "projects": []
+      },
+      {
+        "name": "Terraform",
         "projects": []
       }
     ]
